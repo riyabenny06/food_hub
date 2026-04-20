@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie Hub - Cart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+  <div class="cart-bg-image" aria-hidden="true"></div>
+  <div class="cart-bg-overlay" aria-hidden="true"></div>
+  <div class="cart-spotlight" aria-hidden="true"></div>
+
+  <header class="cart-navbar" id="cartNavbar">
+    <a class="cart-brand" href="home.html" aria-label="Foodie Hub Home">
+      <span class="cart-brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64">
+          <path d="M12 36h40c-2 10-9 16-20 16S14 46 12 36Z"></path>
+          <path d="M10 34h44"></path>
+          <path d="M21 16c3 2 3 6 0 8M31 12c3 2 3 7 0 10M41 16c3 2 3 6 0 8"></path>
+        </svg>
+      </span>
+      <span class="cart-brand-text">Foodie Hub</span>
+    </a>
+
+    <nav class="cart-nav" aria-label="Primary navigation">
+      <a href="home.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="offers.html">Offers</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="cart-actions">
+      <button class="cart-icon-btn" id="cartProfileBtn" type="button" aria-label="Profile">
+        <span class="cart-avatar" aria-hidden="true"></span>
+      </button>
+
+      <a class="cart-icon-btn cart-cart-btn is-active" id="cartLinkBtn" href="cart.html" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6h15l-2 9H7L6 6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+          <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+          <path d="M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+        </svg>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="cart-main">
+    <section class="cart-hero">
+      <h1 class="cart-title">Your Cart</h1>
+      <p class="cart-subtitle">Review your items before placing order</p>
+    </section>
+
+    <section class="cart-layout">
+      <div class="cart-items" id="cartItems"></div>
+
+      <aside class="cart-summary">
+        <div class="cart-summary-inner">
+          <div class="summary-row">
+            <span>Total Items</span>
+            <strong id="cartCountText">0</strong>
+          </div>
+          <div class="summary-row">
+            <span>Total Price</span>
+            <strong id="cartTotalText">$0.00</strong>
+          </div>
+
+          <button class="cart-place-btn" id="placeOrderBtn" type="button">
+            Place Order
+          </button>
+          <div class="cart-place-msg" id="placeOrderMsg" role="status" aria-live="polite"></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="cart-empty" id="cartEmptyState" hidden>
+      <div class="cart-empty-card">
+        <div class="cart-empty-illus" aria-hidden="true">
+          🍔
+        </div>
+        <h2>Your cart is empty</h2>
+        <p>Browse the menu and add something delicious.</p>
+        <a class="cart-browse-btn" href="menu.html">Browse Menu</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cart-footer">
+    <div class="cart-footer-inner">
+      <a href="#">Privacy Policy</a>
+      <span>|</span>
+      <a href="#">Terms of Service</a>
+      <div class="cart-footer-social" aria-hidden="true">
+        <span class="cart-social-dot">f</span>
+        <span class="cart-social-dot">in</span>
+        <span class="cart-social-dot">ig</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="cart.js"></script>
+</body>
+</html>

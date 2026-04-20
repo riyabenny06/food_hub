@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie Hub - Our Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+  <div class="m-bg-image" aria-hidden="true"></div>
+  <div class="m-overlay" aria-hidden="true"></div>
+  <div class="m-spotlight" aria-hidden="true"></div>
+
+  <header class="m-navbar" id="mNavbar">
+    <a class="m-brand" href="index.html" aria-label="Foodie Hub Home">
+      <span class="m-brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64">
+          <path d="M12 36h40c-2 10-9 16-20 16S14 46 12 36Z"></path>
+          <path d="M10 34h44"></path>
+          <path d="M21 16c3 2 3 6 0 8M31 12c3 2 3 7 0 10M41 16c3 2 3 6 0 8"></path>
+        </svg>
+      </span>
+      <span class="m-brand-text">Foodie Hub</span>
+    </a>
+
+    <nav class="m-nav" aria-label="Primary navigation">
+      <a class="m-link" href="index.html">Home</a>
+      <a class="m-link is-active" href="menu.html">Menu</a>
+      <a class="m-link" href="offers.html">Offers</a>
+      <a class="m-link" href="contact.html">Contact</a>
+    </nav>
+
+    <div class="m-actions">
+      <a class="m-icon-btn" href="profile.html" aria-label="Profile">
+        <span class="m-avatar" aria-hidden="true"></span>
+      </a>
+      <a class="m-icon-btn m-cart-btn is-active" href="cart.html" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6h15l-2 9H7L6 6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+          <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+          <path d="M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+        </svg>
+        <span class="m-cart-badge" id="mCartBadge">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="m-main">
+    <section class="m-hero">
+      <div class="m-hero-card">
+        <h1 class="m-title">Our Menu</h1>
+        <p class="m-subtitle">Explore delicious dishes</p>
+        <p class="m-hint">Add items to your cart and checkout anytime.</p>
+
+        <div class="m-filters" role="tablist" aria-label="Category filters">
+          <button class="m-filter is-active" type="button" data-category="All">All</button>
+          <button class="m-filter" type="button" data-category="Pizza">Pizza</button>
+          <button class="m-filter" type="button" data-category="Burger">Burger</button>
+          <button class="m-filter" type="button" data-category="Noodles">Noodles</button>
+          <button class="m-filter" type="button" data-category="Biryani">Biryani</button>
+          <button class="m-filter" type="button" data-category="Desserts">Desserts</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="m-grid-wrap">
+      <div id="mMenuGrid" class="m-grid" aria-live="polite"></div>
+      <div id="mEmptyState" class="m-empty" hidden>
+        <div class="m-empty-illus" aria-hidden="true">🍽️</div>
+        <h2>No dishes found</h2>
+        <p>Try another category.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="m-footer">
+    <div class="m-footer-inner">
+      <a href="#">Privacy Policy</a>
+      <span>|</span>
+      <a href="#">Terms of Service</a>
+    </div>
+  </footer>
+
+  <script src="menu.js"></script>
+</body>
+</html>
+

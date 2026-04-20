@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie Hub - Special Offers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="offers.css">
+</head>
+<body>
+  <div class="o-bg-image" aria-hidden="true"></div>
+  <div class="o-overlay" aria-hidden="true"></div>
+  <div class="o-spotlight" aria-hidden="true"></div>
+
+  <header class="o-navbar" id="oNavbar">
+    <a class="o-brand" href="index.html" aria-label="Foodie Hub Home">
+      <span class="o-brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64">
+          <path d="M12 36h40c-2 10-9 16-20 16S14 46 12 36Z"></path>
+          <path d="M10 34h44"></path>
+          <path d="M21 16c3 2 3 6 0 8M31 12c3 2 3 7 0 10M41 16c3 2 3 6 0 8"></path>
+        </svg>
+      </span>
+      <span class="o-brand-text">Foodie Hub</span>
+    </a>
+
+    <nav class="o-nav" aria-label="Primary navigation">
+      <a class="o-link" href="index.html">Home</a>
+      <a class="o-link" href="menu.html">Menu</a>
+      <a class="o-link is-active" href="offers.html">Offers</a>
+      <a class="o-link" href="contact.html">Contact</a>
+    </nav>
+
+    <div class="o-actions">
+      <a class="o-icon-btn" href="profile.html" aria-label="Profile">
+        <span class="o-avatar" aria-hidden="true"></span>
+      </a>
+      <a class="o-icon-btn o-cart-btn is-active" href="cart.html" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6h15l-2 9H7L6 6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+          <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+          <path d="M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+        </svg>
+        <span class="o-cart-badge" id="oCartBadge">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="o-main">
+    <section class="o-title-wrap">
+      <h1 class="o-title">Special Offers</h1>
+      <p class="o-subtitle">Best deals for you</p>
+      <p class="o-hint">Limited-time savings, updated daily.</p>
+    </section>
+
+    <section class="o-hero-offers" aria-label="Featured offers">
+      <div id="oHeroOffers"></div>
+    </section>
+
+    <section class="o-deals" aria-label="Deals grid">
+      <div class="o-deals-head">
+        <h2>Deals</h2>
+        <p>More ways to save on your favorites.</p>
+      </div>
+      <div id="oDealsGrid" class="o-deals-grid"></div>
+    </section>
+  </main>
+
+  <footer class="o-footer">
+    <div class="o-footer-inner">
+      <a href="#">Privacy Policy</a>
+      <span>|</span>
+      <a href="#">Terms of Service</a>
+    </div>
+  </footer>
+
+  <script src="offers.js"></script>
+</body>
+</html>
+

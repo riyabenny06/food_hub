@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie Hub - Contact Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <div class="c-bg-image" aria-hidden="true"></div>
+  <div class="c-overlay" aria-hidden="true"></div>
+  <div class="c-spotlight" aria-hidden="true"></div>
+
+  <header class="c-navbar" id="cNavbar">
+    <a class="c-brand" href="index.html" aria-label="Foodie Hub Home">
+      <span class="c-brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64">
+          <path d="M12 36h40c-2 10-9 16-20 16S14 46 12 36Z"></path>
+          <path d="M10 34h44"></path>
+          <path d="M21 16c3 2 3 6 0 8M31 12c3 2 3 7 0 10M41 16c3 2 3 6 0 8"></path>
+        </svg>
+      </span>
+      <span class="c-brand-text">Foodie Hub</span>
+    </a>
+
+    <nav class="c-nav" aria-label="Primary navigation">
+      <a class="c-link" href="index.html">Home</a>
+      <a class="c-link" href="menu.html">Menu</a>
+      <a class="c-link" href="offers.html">Offers</a>
+      <a class="c-link is-active" href="contact.html">Contact</a>
+    </nav>
+
+    <div class="c-actions">
+      <a class="c-icon-btn" href="profile.html" aria-label="Profile">
+        <span class="c-avatar" aria-hidden="true"></span>
+      </a>
+      <a class="c-icon-btn c-cart-btn is-active" href="cart.html" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6h15l-2 9H7L6 6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+          <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+          <path d="M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+        </svg>
+        <span class="c-cart-badge" id="cCartBadge">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="c-main">
+    <section class="c-title-wrap">
+      <h1 class="c-title">Contact Us</h1>
+      <p class="c-subtitle">We’d love to hear from you</p>
+    </section>
+
+    <section class="c-layout">
+      <div class="c-card">
+        <form id="cContactForm" class="c-form" novalidate>
+          <label class="c-field">
+            <span class="c-label">Name</span>
+            <input type="text" name="name" required placeholder="Your name">
+          </label>
+          <label class="c-field">
+            <span class="c-label">Email</span>
+            <input type="email" name="email" required placeholder="you@example.com">
+          </label>
+          <label class="c-field">
+            <span class="c-label">Message</span>
+            <textarea name="message" required rows="5" placeholder="Write your message..."></textarea>
+          </label>
+
+          <button type="submit" class="c-submit-btn">Send Message</button>
+          <p class="c-form-msg" id="cFormMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <aside class="c-details">
+        <div class="c-details-card">
+          <h2 class="c-details-title">Contact Details</h2>
+          <div class="c-detail">
+            <div class="c-detail-label">Email</div>
+            <div class="c-detail-value">support@foodiehub.com</div>
+          </div>
+          <div class="c-detail">
+            <div class="c-detail-label">Phone</div>
+            <div class="c-detail-value">+91 XXXXX XXXXX</div>
+          </div>
+          <div class="c-detail">
+            <div class="c-detail-label">Location</div>
+            <div class="c-detail-value">India</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="c-footer">
+    <div class="c-footer-inner">
+      <a href="#">Privacy Policy</a>
+      <span>|</span>
+      <a href="#">Terms of Service</a>
+    </div>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>
+
